@@ -1,0 +1,14 @@
+{
+  "name": "steelmoth-agy-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Steelmoth Official Plugin #3 — Lightweight Google Antigravity specialist helper running inside your Agent VM.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
