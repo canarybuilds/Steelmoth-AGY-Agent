@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 export const PLUGIN_MANIFEST = {
   schemaVersion: 1,
   id: 'steelmoth-agy-agent',
-  name: 'Steelmoth AGY Agent',
+  name: 'Antigravity Sub-agent',
   version: '0.1.0',
   description: 'Lightweight Google Antigravity specialist helper running inside your isolated Agent VM.',
   category: 'agents',

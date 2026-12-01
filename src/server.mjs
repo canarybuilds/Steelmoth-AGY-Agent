@@ -69,6 +69,12 @@ export function createAgyAgentServer(supervisor = new AgySpecialistSupervisor(),
         });
       }
 
+      if (typeof msg?.method === 'string' && msg.method.startsWith('notifications/')) {
+        res.writeHead(202, { 'Cache-Control': 'no-store' });
+        res.end();
+        return;
+      }
+
       if (msg?.method === 'tools/list') {
         return json(200, {
           jsonrpc: '2.0',

@@ -147,8 +147,15 @@ describe('Steelmoth AGY Agent', () => {
     const port = srv.address().port;
     const manifest = await (await fetch(`http://127.0.0.1:${port}/plugin.json`)).json();
     assert.equal(manifest.id, PLUGIN_MANIFEST.id);
+    assert.equal(manifest.name, 'Antigravity Sub-agent');
     const unauth = await fetch(`http://127.0.0.1:${port}/mcp`, { method: 'POST', body: '{}' });
     assert.equal(unauth.status, 401);
+    const notif = await fetch(`http://127.0.0.1:${port}/mcp`, {
+      method: 'POST',
+      headers: { Authorization: 'Bearer s3cr3t', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }),
+    });
+    assert.equal(notif.status, 202);
     srv.close();
     fs.rmSync(tmp, { recursive: true, force: true });
   });
