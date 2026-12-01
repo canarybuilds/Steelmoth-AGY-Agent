@@ -66,7 +66,7 @@ rl.on('line', (line) => {
   return script;
 }
 
-describe('Steelmoth AGY Agent (Official Plugin #3)', () => {
+describe('Steelmoth AGY Agent', () => {
   test('core helpers scrub env secrets, enforce Gemini-only models, and verify Bearer secrets', () => {
     const clean = buildScrubbedAgyEnv({
       PATH: '/usr/bin',

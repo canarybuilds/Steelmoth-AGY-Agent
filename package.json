@@ -2,8 +2,17 @@
   "name": "steelmoth-agy-agent",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
-  "description": "Steelmoth Official Plugin #3 — Lightweight Google Antigravity specialist helper running inside your Agent VM.",
+  "description": "Lightweight Google Antigravity specialist helper plugin running inside Steelmoth's isolated Agent VM.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/canarybuilds/Steelmoth-AGY-Agent.git"
+  },
+  "homepage": "https://github.com/canarybuilds/Steelmoth-AGY-Agent#readme",
+  "bugs": {
+    "url": "https://github.com/canarybuilds/Steelmoth-AGY-Agent/issues"
+  },
   "scripts": {
     "start": "node src/server.mjs",
     "test": "node --test test/*.test.mjs"

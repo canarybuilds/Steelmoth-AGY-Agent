@@ -1,5 +1,5 @@
 /**
- * Steelmoth AGY Agent HTTP server (Official Plugin #3, default 127.0.0.1:8096).
+ * Steelmoth AGY Agent HTTP server (default 127.0.0.1:8096).
  * Endpoints:
  *   GET  /plugin.json : Steelmoth Runtime Plugin manifest
  *   GET  /health      : Awake/sleeping status, RSS MB, Google plan tier

@@ -1,5 +1,5 @@
 /**
- * Pure core helpers for Steelmoth AGY Agent (Official Plugin #3).
+ * Pure core helpers for Steelmoth AGY Agent.
  * Zero filesystem / network side effects — 100% unit-testable.
  */
 import crypto from 'node:crypto';
